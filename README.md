@@ -28,10 +28,10 @@ To create the solid model from given drawing and section the solid model
 
 
 ## INPUT:
-<img width="600" height="505" alt="Screenshot 2026-12-07 152049" src="https://github.com/user-attachments/assets/e4854beb-fe7c-4713-b8c5-bda4a6da9a54" />
+<img width="1062" height="602" alt="Screenshot 2026-11-16 161752" src="https://github.com/user-attachments/assets/af5179f0-b57c-48e3-858a-fb710f96a542" />
 
 ## OUTPUT:
-<img width="562" height="322" alt="Screenshot 2026-12-07 152105" src="https://github.com/user-attachments/assets/ef21d1b1-7ff4-47b5-9580-ce87d61a57ce" />
+<img width="1066" height="732" alt="Screenshot 2026-11-16 163151" src="https://github.com/user-attachments/assets/46a3cb41-9bfe-442f-8866-ba6c6ed9c2b9" />
 
 ## RESULT:
 
